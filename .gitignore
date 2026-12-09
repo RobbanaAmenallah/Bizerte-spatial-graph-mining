@@ -1,0 +1,29 @@
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+
+# QGIS temporary files
+*.qgz~
+*.qgs~
+*.qgd~
+*.gpkg-shm
+*.gpkg-wal
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Local only: backup of the original notebook and editor tooling
+BizerteGraphMining_original_backup.ipynb
+.github/modernize/
+bizerte_input/

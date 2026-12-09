@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "key_junctions_wgs84",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "role": "betweenness rank 1", "betweenness": 0.282 }, "geometry": { "type": "Point", "coordinates": [ 9.670531882394659, 37.0337341829755 ] } },
+{ "type": "Feature", "properties": { "role": "betweenness rank 2", "betweenness": 0.281 }, "geometry": { "type": "Point", "coordinates": [ 9.680232402256998, 37.033922350901229 ] } },
+{ "type": "Feature", "properties": { "role": "betweenness rank 3", "betweenness": 0.281 }, "geometry": { "type": "Point", "coordinates": [ 9.673776372926458, 37.033810452707549 ] } },
+{ "type": "Feature", "properties": { "role": "betweenness rank 4", "betweenness": 0.281 }, "geometry": { "type": "Point", "coordinates": [ 9.671196234948882, 37.033716905456856 ] } },
+{ "type": "Feature", "properties": { "role": "betweenness rank 5", "betweenness": 0.239 }, "geometry": { "type": "Point", "coordinates": [ 9.682898964816212, 37.034499266722193 ] } },
+{ "type": "Feature", "properties": { "role": "worst junction failure (S6)", "betweenness": 0.07 }, "geometry": { "type": "Point", "coordinates": [ 9.558938850225008, 36.871296257449117 ] } }
+]
+}

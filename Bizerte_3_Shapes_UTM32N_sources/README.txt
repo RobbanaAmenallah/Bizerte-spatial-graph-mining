@@ -1,0 +1,1 @@
+BIZERTE DATA, NOT BEJA. Source ADM_GOV=BIZERTE. Missing .prj; confirm source before assigning WGS84/UTM 32N EPSG:32632. ADM 16 polygons: 14 named delegations, separate small Bizerte Nord polygon, 1 special LACS. One urban-zone centroid falls inside LACS.
